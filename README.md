@@ -131,8 +131,10 @@ Save the completed drawing.
 <img width="1077" height="650" alt="WhatsApp Image 2026-12-02 at 14 16 36" src="https://github.com/user-attachments/assets/2f32a5dd-a733-4e6e-a261-47fc3ff5d422" />
 
 
+<img width="891" height="508" alt="Screenshot 2026-11-30 213536(1)" src="https://github.com/user-attachments/assets/0ee3d5e9-8b8d-47e8-ab50-33eca1a2f34e" />
 
-<img width="1920" height="1200" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/b88000e7-aae6-4b7c-8411-0431b181138a" />
+
+
 
 
 
